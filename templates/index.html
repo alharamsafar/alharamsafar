@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ site.brand_name }} | Hajj, Umrah, Ziyarah &amp; Tours</title>
+  <meta name="description" content="{{ site.brand_name }} – {{ site.tagline }}. Hajj, Umrah, Ziyarah, flight booking, hotel reservations, visa assistance, domestic and international tour packages from Moradabad, Uttar Pradesh." />
+  <meta name="theme-color" content="#083A1E" />
+  <link rel="icon" type="image/png" href="/static/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/static/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <!-- Animated Brand Preloader (smooth & skippable) -->
+  <div id="preloader" class="preloader" aria-hidden="true" title="Click to skip">
+    <div class="preloader-inner">
+      <div class="preloader-ring">
+        <span class="ring-outer"></span>
+        <span class="ring-inner"></span>
+        <img src="/static/images/logo.png" alt="{{ site.brand_name }}" class="preloader-logo" />
+      </div>
+      <p class="preloader-title">{{ site.brand_name }}</p>
+      <p class="preloader-tagline">{{ site.tagline }}</p>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Top Info Ribbon (Full Width Edge-to-Edge) -->
+  <div class="topbar">
+    <div class="edge-inner topbar-content">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          {{ site.address_short }}
+        </span>
+        <span class="topbar-sep">•</span>
+        <a class="topbar-item" href="mailto:{{ site.email }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.2 8-5.2V7H4zm16 10V9.7l-7.46 4.85a1 1 0 0 1-1.08 0L4 9.7V17h16z"/></svg>
+          {{ site.email }}
+        </a>
+      </div>
+      <div class="topbar-right">
+        <a class="topbar-link" href="tel:+91{{ site.primary_phone }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.05 15.05 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.58 1 1 0 0 1-.25 1.02L6.6 10.8z"/></svg>
+          {{ site.primary_phone }}
+        </a>
+        <span class="topbar-sep">|</span>
+        <a class="topbar-link topbar-wa" href="{{ wa_url('Assalamu Alaikum, I would like to enquire about Hajj / Umrah / Tour packages.') }}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.03.79.81-2.95-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.15c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+          WhatsApp: {{ site.whatsapp }}
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header id="header" class="site-header">
+    <div class="edge-inner nav-wrap">
+      <a href="#home" class="brand" aria-label="{{ site.brand_name }}">
+        <span class="logo-animated-badge">
+          <span class="logo-orbit" aria-hidden="true"></span>
+          <span class="logo-sheen" aria-hidden="true"></span>
+          <img src="/static/images/logo-nav.png" alt="{{ site.brand_name }} Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AL HARAM SAFAR</span>
+          <span class="brand-sub">TOUR &amp; TRAVELS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#haramain-reel" class="nav-link">Makkah &amp; Madinah</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#why-choose" class="nav-link">Why Us</a>
+        <a href="#vision" class="nav-link">Mission &amp; Vision</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold btn-sm">Plan Journey</a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="#home" class="drawer-link">Home</a>
+      <a href="#about" class="drawer-link">About Us</a>
+      <a href="#haramain-reel" class="drawer-link">Makkah &amp; Madinah Reel</a>
+      <a href="#services" class="drawer-link">Our Services</a>
+      <a href="#why-choose" class="drawer-link">Why Choose Us</a>
+      <a href="#vision" class="drawer-link">Mission, Vision &amp; Commitment</a>
+      <a href="#faq" class="drawer-link">FAQs</a>
+      <a href="#contact" class="drawer-link">Contact &amp; Enquiry</a>
+      <div class="drawer-cta">
+        <a href="tel:+91{{ site.primary_phone }}" class="btn btn-outline-light">Call {{ site.primary_phone }}</a>
+        <a href="{{ wa_url('Assalamu Alaikum, I would like to enquire about your travel packages.') }}" target="_blank" rel="noopener" class="btn btn-gold">WhatsApp Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION — Full-Bleed Animated Kaaba & Madinah Backdrop + Animated Logo Crest -->
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        {% if videos %}
+        <video class="hero-bg-video" autoplay muted loop playsinline poster="/static/images/hero_kaaba_night.jpg">
+          <source src="/static/{{ videos[0].src }}" type="{{ videos[0].mime }}" />
+        </video>
+        {% else %}
+        {% for scene in scenes %}
+        <div class="hero-slide {% if loop.first %}active{% endif %} {{ scene.motion }}" style="background-image: url('/static/{{ scene.image }}');"></div>
+        {% endfor %}
+        {% endif %}
+        <div class="hero-overlay"></div>
+        <canvas id="goldParticles" class="hero-particles"></canvas>
+      </div>
+
+      <div class="edge-inner hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pill-dot"></span>
+            {{ site.sub_tagline }}
+          </div>
+          <h1 class="hero-title">
+            <span class="title-gold">{{ site.brand_name }}</span>
+            <span class="title-sub">{{ site.tagline }}</span>
+          </h1>
+          <p class="hero-lead">
+            Comfortable, well-organised, and trusted journeys to the Holy Cities of <strong>Makkah</strong> and <strong>Madinah</strong> — plus domestic &amp; international tours, flights, hotels, and visa assistance.
+          </p>
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-gold btn-lg">
+              Explore Our Services
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels, I would like to enquire about Hajj / Umrah packages.') }}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm4.5 12.05c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+              WhatsApp Enquiry
+            </a>
+            <a href="#haramain-reel" class="btn btn-glass btn-lg">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Watch Haramain Reel
+            </a>
+          </div>
+
+          <div class="hero-quick-meta">
+            <a href="tel:+91{{ site.primary_phone }}" class="meta-chip">
+              <strong>Call:</strong> {{ site.primary_phone }}
+            </a>
+            <a href="tel:+91{{ site.secondary_phone }}" class="meta-chip">
+              <strong>Alt / WA:</strong> {{ site.secondary_phone }}
+            </a>
+            <span class="meta-chip">
+              <strong>Office:</strong> Moradabad, UP – 244402
+            </span>
+          </div>
+        </div>
+
+        <!-- Animated Brand Crest Medallion -->
+        <div class="hero-crest-wrap" aria-hidden="true">
+          <div class="hero-crest">
+            <span class="crest-ring crest-ring-1"></span>
+            <span class="crest-ring crest-ring-2"></span>
+            <span class="crest-glow"></span>
+            <div class="crest-plate">
+              <span class="logo-sheen"></span>
+              <img src="/static/images/logo.png" alt="Al Haram Safar Emblem" class="crest-logo" />
+            </div>
+            <div class="crest-caption">
+              <span>EST. TRUST • MORADABAD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Scene Indicators -->
+      {% if not videos %}
+      <div class="edge-inner hero-indicators">
+        <div class="indicator-label">
+          <span class="live-dot"></span>
+          <span id="heroSceneLabel">{{ scenes[0].title }} — {{ scenes[0].location }}</span>
+        </div>
+        <div class="indicator-dots" role="tablist" aria-label="Hero backdrop scenes">
+          {% for scene in scenes %}
+          <button class="hero-dot {% if loop.first %}active{% endif %}" data-hero-idx="{{ loop.index0 }}" aria-label="View {{ scene.title }}"></button>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </section>
+
+    <!-- TRUST & SERVICE PROMISE STRIP (Full Width) -->
+    <section class="promise-strip" aria-label="Our Service Promise">
+      <div class="edge-inner promise-grid">
+        <div class="promise-item reveal">
+          <div class="promise-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6l-8-4zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6z"/></svg>
+          </div>
+          <div>
+            <h3>Honest Guidance</h3>
+            <p>Transparent communication &amp; clear travel advice</p>
+          </div>
+        </div>
+        <div class="promise-item reveal">
+          <div class="promise-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2 10h2v10h16V10h2L12 3zm0 2.6L18 10v8H6v-8l6-4.4zM9 18v-5h6v5H9z"/></svg>
+          </div>
+          <div>
+            <h3>Hajj &amp; Umrah Care</h3>
+            <p>Dedicated support for Makkah &amp; Madinah journeys</p>
+          </div>
+        </div>
+        <div class="promise-item reveal">
+          <div class="promise-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+          </div>
+          <div>
+            <h3>Global &amp; India Tours</h3>
+            <p>Flights, hotels, visas &amp; custom tour planning</p>
+          </div>
+        </div>
+        <div class="promise-item reveal">
+          <div class="promise-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1a9 9 0 0 0-9 9v7a3 3 0 0 0 3 3h2v-8H5v-2a7 7 0 0 1 14 0v2h-3v8h2a3 3 0 0 0 3-3v-7a9 9 0 0 0-9-9z"/></svg>
+          </div>
+          <div>
+            <h3>Personalised Support</h3>
+            <p>From first enquiry through every stage of travel</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="section section-ivory">
+      <div class="edge-inner about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-main">
+            <img src="/static/images/hero_madinah_dome.jpg" alt="Al-Masjid an-Nabawi Green Dome in Madinah" loading="lazy" />
+            <div class="about-tag">
+              <span>Madinah al-Munawwarah</span>
+            </div>
+          </div>
+          <div class="about-img-inset">
+            <img src="/static/images/hero_kaaba_night.jpg" alt="Holy Kaaba in Makkah at twilight" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <img src="/static/images/logo-nav.png" alt="" class="mini-logo" />
+            <div>
+              <strong>Every Journey</strong>
+              <span>Begins with Trust</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <span class="eyebrow">About Us</span>
+          <h2 class="section-title">Dedicated to Your Sacred &amp; Memorable Journeys</h2>
+          <div class="gold-divider"></div>
+          <p class="body-lg">{{ site.about_text }}</p>
+          <div class="about-highlights">
+            <div class="highlight-chip">
+              <span class="check-dot">✓</span>
+              Individuals, Families &amp; Groups
+            </div>
+            <div class="highlight-chip">
+              <span class="check-dot">✓</span>
+              Makkah, Madinah &amp; Ziyarah
+            </div>
+            <div class="highlight-chip">
+              <span class="check-dot">✓</span>
+              Domestic &amp; International Trips
+            </div>
+            <div class="highlight-chip">
+              <span class="check-dot">✓</span>
+              Visa, Flights &amp; Hotel Assistance
+            </div>
+          </div>
+          <div class="about-cta">
+            <a href="#contact" class="btn btn-emerald">Speak With Our Team</a>
+            <a href="tel:+91{{ site.primary_phone }}" class="btn btn-outline-emerald">Call {{ site.primary_phone }}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED MAKKAH & MADINAH ANIMATED VIDEO / CINEMA SHOWCASE -->
+    <section id="haramain-reel" class="section section-dark reel-section">
+      <div class="edge-inner">
+        <div class="section-head head-light reveal">
+          <span class="eyebrow eyebrow-gold">Haramain Visual Journey</span>
+          <h2 class="section-title text-light">Experience Makkah &amp; Madinah</h2>
+          <p class="section-desc text-muted-light">
+            A serene animated visual showcase of the Holy Kaaba and Al-Masjid an-Nabawi — inspiring every step of your sacred pilgrimage.
+          </p>
+        </div>
+
+        <div class="cinema-player reveal" id="cinemaPlayer">
+          {% if videos %}
+          <!-- Real uploaded MP4/WebM auto-detected in static/videos/ -->
+          <div class="cinema-video-wrap">
+            <video id="localHaramVideo" controls autoplay muted loop playsinline poster="/static/images/hero_kaaba_night.jpg">
+              {% for v in videos %}
+              <source src="/static/{{ v.src }}" type="{{ v.mime }}" />
+              {% endfor %}
+            </video>
+            {% if videos|length > 1 %}
+            <div class="video-switcher">
+              {% for v in videos %}
+              <button class="scene-pill {% if loop.first %}active{% endif %}" data-video-src="/static/{{ v.src }}" data-video-mime="{{ v.mime }}">{{ v.label }}</button>
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+          {% else %}
+          <!-- High-Definition Animated Ken Burns Cinema Reel -->
+          <div class="cinema-stage" aria-live="polite">
+            {% for scene in scenes %}
+            <div class="cinema-frame {% if loop.first %}active{% endif %} {{ scene.motion }}" data-scene-idx="{{ loop.index0 }}">
+              <img src="/static/{{ scene.image }}" alt="{{ scene.title }}" />
+              <div class="cinema-vignette"></div>
+              <div class="cinema-caption">
+                <span class="cinema-loc">{{ scene.location }}</span>
+                <h3>{{ scene.title }}</h3>
+                <p>{{ scene.subtitle }} — {{ scene.caption }}</p>
+              </div>
+            </div>
+            {% endfor %}
+
+            <button class="cinema-arrow cinema-prev" id="cinemaPrev" aria-label="Previous scene">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="cinema-arrow cinema-next" id="cinemaNext" aria-label="Next scene">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <div class="cinema-hud">
+              <button id="cinemaToggle" class="hud-btn" aria-label="Pause slideshow">
+                <svg id="iconPause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                <svg id="iconPlay" viewBox="0 0 24 24" hidden><path d="M8 5v14l11-7z"/></svg>
+              </button>
+              <div class="cinema-progress">
+                <div class="cinema-progress-fill" id="cinemaProgress"></div>
+              </div>
+              <span class="cinema-counter" id="cinemaCounter">1 / {{ scenes|length }}</span>
+            </div>
+          </div>
+
+          <div class="scene-tabs" role="tablist" aria-label="Makkah and Madinah scenes">
+            {% for scene in scenes %}
+            <button class="scene-pill {% if loop.first %}active{% endif %}" data-scene-target="{{ loop.index0 }}" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}">
+              <img src="/static/{{ scene.image }}" alt="" />
+              <span>
+                <strong>{{ scene.title }}</strong>
+                <small>{{ scene.location }}</small>
+              </span>
+            </button>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR SERVICES — 4 Columns Full Width on Laptop (2 rows × 4 cards = 8 services) -->
+    <section id="services" class="section section-white">
+      <div class="edge-inner">
+        <div class="section-head reveal">
+          <span class="eyebrow">Our Services</span>
+          <h2 class="section-title">Complete Pilgrimage &amp; Travel Solutions</h2>
+          <p class="section-desc">
+            From Hajj and Umrah arrangements to worldwide holidays, flight tickets, hotels, and visa guidance — thoughtfully planned under one roof.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          {% for svc in services %}
+          <article class="service-card reveal" id="service-{{ svc.id }}">
+            <div class="service-img-wrap">
+              <img src="/static/{{ svc.image }}" alt="{{ svc.title }}" loading="lazy" />
+              <span class="service-badge">{{ svc.badge }}</span>
+            </div>
+            <div class="service-body">
+              <span class="service-meta">{{ svc.highlights }}</span>
+              <h3>{{ svc.title }}</h3>
+              <p>{{ svc.short }}</p>
+              <div class="service-actions">
+                <button type="button" class="btn btn-emerald btn-sm inquire-trigger" data-service="{{ svc.title }}">
+                  Request Details
+                </button>
+                <a class="btn-wa-inline" href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels, I would like details about ' ~ svc.title ~ '.') }}" target="_blank" rel="noopener" aria-label="Enquire about {{ svc.title }} on WhatsApp">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm4.5 12.05c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-choose" class="section section-ivory">
+      <div class="edge-inner">
+        <div class="why-top reveal">
+          <div>
+            <span class="eyebrow">Why Choose Us</span>
+            <h2 class="section-title">Why Choose Al Haram Safar Tour &amp; Travels?</h2>
+            <div class="gold-divider"></div>
+          </div>
+          <p class="body-lg why-intro">{{ site.why_choose_text }}</p>
+        </div>
+
+        <div class="pillars-grid">
+          {% for p in pillars %}
+          <div class="pillar-card reveal">
+            <span class="pillar-num">{{ p.number }}</span>
+            <h3>{{ p.title }}</h3>
+            <p>{{ p.desc }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR MISSION, VISION & COMMITMENT -->
+    <section id="vision" class="section section-emerald-pattern">
+      <div class="edge-inner">
+        <div class="section-head head-light reveal">
+          <span class="eyebrow eyebrow-gold">Our Purpose</span>
+          <h2 class="section-title text-light">Mission, Vision &amp; Commitment</h2>
+        </div>
+
+        <div class="trio-grid">
+          <article class="trio-card reveal">
+            <div class="trio-arch" aria-hidden="true"></div>
+            <span class="trio-label">01 • PURPOSE</span>
+            <h3>Our Mission</h3>
+            <p>{{ site.mission_text }}</p>
+          </article>
+
+          <article class="trio-card trio-card-featured reveal">
+            <div class="trio-arch" aria-hidden="true"></div>
+            <span class="trio-label">02 • DIRECTION</span>
+            <h3>Our Vision</h3>
+            <p>{{ site.vision_text }}</p>
+          </article>
+
+          <article class="trio-card reveal">
+            <div class="trio-arch" aria-hidden="true"></div>
+            <span class="trio-label">03 • PROMISE</span>
+            <h3>Our Commitment</h3>
+            <p>{{ site.commitment_text }}</p>
+          </article>
+        </div>
+
+        <div class="trust-banner reveal">
+          <p>“{{ site.closing_tagline }}”</p>
+          <a href="{{ wa_url('Assalamu Alaikum, I would like to start planning my journey with Al Haram Safar Tour & Travels.') }}" target="_blank" rel="noopener" class="btn btn-gold">
+            Start Planning on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="section section-white">
+      <div class="edge-inner faq-layout">
+        <div class="faq-side reveal">
+          <span class="eyebrow">Helpful Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="gold-divider"></div>
+          <p class="body-md">
+            Planning your first Umrah, preparing for Hajj, or booking a family holiday? Here are quick answers to common enquiries.
+          </p>
+          <div class="faq-contact-box">
+            <strong>Still have a question?</strong>
+            <span>Call or WhatsApp our team directly.</span>
+            <div class="faq-btns">
+              <a href="tel:+91{{ site.primary_phone }}" class="btn btn-emerald btn-sm">{{ site.primary_phone }}</a>
+              <a href="{{ wa_url('Assalamu Alaikum, I have a question regarding your travel services.') }}" target="_blank" rel="noopener" class="btn btn-gold btn-sm">WhatsApp Us</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          {% for faq in faqs %}
+          <div class="faq-item reveal {% if loop.first %}open{% endif %}">
+            <button class="faq-question" type="button" aria-expanded="{{ 'true' if loop.first else 'false' }}">
+              <span>{{ faq.q }}</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>{{ faq.a }}</p>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US & LIVE PYTHON ENQUIRY FORM -->
+    <section id="contact" class="section section-ivory">
+      <div class="edge-inner">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contact Us</span>
+          <h2 class="section-title">Begin Your Journey With Us</h2>
+          <p class="section-desc">
+            For Hajj, Umrah, Ziyarah, flight bookings, hotel reservations and domestic or international tour packages, contact our team.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details + Map -->
+          <div class="contact-info reveal">
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                </div>
+                <div>
+                  <h4>Office Address</h4>
+                  <p>{{ site.address }}</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.05 15.05 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.58 1 1 0 0 1-.25 1.02L6.6 10.8z"/></svg>
+                </div>
+                <div>
+                  <h4>Contact Numbers</h4>
+                  <p>
+                    <a href="tel:+91{{ site.primary_phone }}">{{ site.primary_phone }}</a> &nbsp;|&nbsp;
+                    <a href="tel:+91{{ site.secondary_phone }}">{{ site.secondary_phone }}</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon info-icon-wa">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm4.5 12.05c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+                </div>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <p><a href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels.') }}" target="_blank" rel="noopener">{{ site.whatsapp }} (Chat Now)</a></p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.2 8-5.2V7H4zm16 10V9.7l-7.46 4.85a1 1 0 0 1-1.08 0L4 9.7V17h16z"/></svg>
+                </div>
+                <div>
+                  <h4>Email &amp; Website</h4>
+                  <p>
+                    <a href="mailto:{{ site.email }}">{{ site.email }}</a><br />
+                    <a href="{{ site.website_url }}" target="_blank" rel="noopener">{{ site.website }}</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-card">
+              <iframe
+                title="Al Haram Safar Tour & Travels Location - Badi Mandi, Bhojpur, Moradabad"
+                src="https://www.google.com/maps?q=Bhojpur,+Moradabad,+Uttar+Pradesh+244402,+India&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right: Live Inquiry Form -->
+          <div class="form-card reveal">
+            <h3>Send an Enquiry</h3>
+            <p class="form-sub">Fill in your travel details — our team will get back to you quickly, or you can send directly on WhatsApp.</p>
+
+            <form id="inquiryForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fName">Full Name *</label>
+                  <input type="text" id="fName" name="name" placeholder="Enter your name" required />
+                </div>
+                <div class="field">
+                  <label for="fPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="fPhone" name="phone" placeholder="e.g. 9876543210" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="fEmail">Email Address</label>
+                  <input type="email" id="fEmail" name="email" placeholder="Optional" />
+                </div>
+                <div class="field">
+                  <label for="fService">Select Service *</label>
+                  <select id="fService" name="service" required>
+                    {% for svc in services %}
+                    <option value="{{ svc.title }}">{{ svc.title }}</option>
+                    {% endfor %}
+                    <option value="Custom Travel Package">Custom Travel Package</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="fTravelers">Number of Travelers</label>
+                  <input type="text" id="fTravelers" name="travelers" placeholder="e.g. 2 Adults, 1 Child" />
+                </div>
+                <div class="field">
+                  <label for="fDate">Preferred Month / Date</label>
+                  <input type="text" id="fDate" name="travel_date" placeholder="e.g. Ramadan / Next Month" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="fMessage">Message / Requirements</label>
+                <textarea id="fMessage" name="message" rows="4" placeholder="Tell us about your budget, departure city, hotel preference, or any special needs..."></textarea>
+              </div>
+
+              <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" id="submitBtn" class="btn btn-emerald btn-lg">
+                  Submit Enquiry
+                </button>
+                <a id="directWaBtn" href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels, I would like to enquire about a travel package.') }}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+                  Send via WhatsApp
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FULL-WIDTH FOOTER -->
+  <footer class="site-footer">
+    <div class="edge-inner footer-grid">
+      <div class="footer-brand">
+        <div class="footer-crest-row">
+          <div class="footer-logo-crest">
+            <span class="logo-sheen"></span>
+            <img src="/static/images/logo.png" alt="{{ site.brand_name }}" />
+          </div>
+          <div>
+            <h3>{{ site.brand_name }}</h3>
+            <span class="footer-tag">{{ site.tagline }}</span>
+          </div>
+        </div>
+        <p>{{ site.footer_description }}</p>
+        <p class="footer-motto">{{ site.closing_tagline }}</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#haramain-reel">Makkah &amp; Madinah Reel</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#why-choose">Why Choose Us</a></li>
+          <li><a href="#vision">Mission &amp; Vision</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          {% for svc in services %}
+          <li><a href="#service-{{ svc.id }}">{{ svc.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Office &amp; Contact</h4>
+        <ul class="footer-contact">
+          <li><strong>Address:</strong> {{ site.address }}</li>
+          <li><strong>Contact:</strong> <a href="tel:+91{{ site.primary_phone }}">{{ site.primary_phone }}</a> / <a href="tel:+91{{ site.secondary_phone }}">{{ site.secondary_phone }}</a></li>
+          <li><strong>WhatsApp:</strong> <a href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels.') }}" target="_blank" rel="noopener">{{ site.whatsapp }}</a></li>
+          <li><strong>Email:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><strong>Website:</strong> <a href="{{ site.website_url }}" target="_blank" rel="noopener">{{ site.website }}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="edge-inner footer-bottom-row">
+        <p>&copy; {{ site.year }} {{ site.brand_name }}. All Rights Reserved.</p>
+        <p>{{ site.location }}</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Laptop & Mobile) -->
+  <a class="fab-whatsapp" href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels, I would like to enquire about your services.') }}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm4.5 12.05c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+    <span class="fab-label">WhatsApp Us</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><path d="m18 15-6-6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Mobile Bottom Sticky Bar -->
+  <div class="mobile-bottom-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+91{{ site.primary_phone }}" class="mbb-btn mbb-call">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.05 15.05 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.58 1 1 0 0 1-.25 1.02L6.6 10.8z"/></svg>
+      Call Now
+    </a>
+    <a href="{{ wa_url('Assalamu Alaikum Al Haram Safar Tour & Travels, I would like to enquire.') }}" target="_blank" rel="noopener" class="mbb-btn mbb-wa">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm4.5 12.05c-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.77.97-.14.17-.28.19-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.38.1-.5.11-.11.25-.28.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+      WhatsApp
+    </a>
+    <a href="#contact" class="mbb-btn mbb-inq">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.2 8-5.2V7H4zm16 10V9.7l-7.46 4.85a1 1 0 0 1-1.08 0L4 9.7V17h16z"/></svg>
+      Enquire
+    </a>
+  </div>
+
+  <script>
+    window.ALHARAM_SCENES = {{ scenes|tojson }};
+    window.ALHARAM_WA_INTL = "{{ site.whatsapp_intl }}";
+    window.ALHARAM_BRAND = "{{ site.brand_name }}";
+  </script>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

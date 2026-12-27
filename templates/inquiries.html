@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Enquiries | {{ site.brand_name }}</title>
+  <link rel="icon" type="image/png" href="/static/images/favicon.png" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <style>
+    body { background: #FAF7F0; color: #142119; }
+    .admin-wrap { width: 100%; padding: 28px clamp(16px, 2.5vw, 36px) 60px; }
+    .admin-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 2px solid #E3BF5A; }
+    .admin-brand { display: flex; align-items: center; gap: 14px; }
+    .admin-brand img { height: 52px; }
+    .admin-brand h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.9rem; color: #083A1E; margin: 0; }
+    .admin-table-wrap { width: 100%; overflow-x: auto; background: #fff; border-radius: 14px; box-shadow: 0 10px 30px rgba(8,58,30,0.08); border: 1px solid #e6dfd0; }
+    table { width: 100%; border-collapse: collapse; min-width: 780px; }
+    th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #efe9dc; vertical-align: top; font-size: 0.92rem; }
+    th { background: #083A1E; color: #F8F4EA; font-weight: 600; white-space: nowrap; }
+    tr:hover td { background: #FAF7F0; }
+    .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #E9F3EC; color: #0D522B; font-weight: 600; font-size: 0.8rem; }
+    .empty-state { padding: 48px 24px; text-align: center; color: #5b6960; }
+  </style>
+</head>
+<body>
+  <div class="admin-wrap">
+    <div class="admin-top">
+      <div class="admin-brand">
+        <img src="/static/images/logo-nav.png" alt="{{ site.brand_name }}" />
+        <div>
+          <h1>Saved Customer Enquiries</h1>
+          <p style="margin:0;color:#4B5A50;font-size:0.92rem;">{{ site.brand_name }} — Local Dashboard</p>
+        </div>
+      </div>
+      <a href="/" class="btn btn-emerald btn-sm">← Back to Website</a>
+    </div>
+
+    {% if not authorized %}
+      <div class="admin-table-wrap empty-state">
+        <h2>Access Restricted</h2>
+        <p>Please open this page with the configured <code>?key=YOUR_ADMIN_KEY</code> query parameter.</p>
+      </div>
+    {% elif not inquiries %}
+      <div class="admin-table-wrap empty-state">
+        <h2>No enquiries yet</h2>
+        <p>When visitors submit the contact form on the website, their details will appear here automatically.</p>
+      </div>
+    {% else %}
+      <div class="admin-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Phone / WhatsApp</th>
+              <th>Service</th>
+              <th>Travelers / Date</th>
+              <th>Message</th>
+              <th>Email</th>
+              <th>Submitted (UTC)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in inquiries %}
+            <tr>
+              <td><strong>{{ row.id }}</strong></td>
+              <td><strong>{{ row.full_name }}</strong></td>
+              <td>
+                <a href="tel:{{ row.phone }}" style="color:#0D522B;font-weight:600;">{{ row.phone }}</a>
+              </td>
+              <td><span class="pill">{{ row.service }}</span></td>
+              <td>{{ row.travelers or '—' }}<br /><small style="color:#65746a;">{{ row.travel_date or '' }}</small></td>
+              <td>{{ row.message or '—' }}</td>
+              <td>{{ row.email or '—' }}</td>
+              <td style="white-space:nowrap;font-size:0.82rem;color:#5a695f;">{{ row.created_at }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
